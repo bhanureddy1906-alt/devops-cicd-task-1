@@ -24,7 +24,7 @@ app.get("/", (req, res) => {
             <h1>DevOps CI/CD Pipeline</h1>
             <h2>Welcome to my Node.js Application</h2>
             <p>Developed by Bhanuprasad P</p>
-            <p>Application Version: 1.0.0</p>
+            <p>Application Version: 2.0.0</p>
             <h3 class="status">
                 Application Running Successfully
             </h3>
