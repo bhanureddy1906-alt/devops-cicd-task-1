@@ -7,7 +7,7 @@ app.get("/", (req, res) => {
     res.send(`
         <html>
         <head>
-            <title>DevOps CI/CD Project</title>
+            <title>My Devops CI/CD Project</title>
             <style>
                 body {
                     background: #0f172a;
