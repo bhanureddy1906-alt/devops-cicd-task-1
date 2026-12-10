@@ -21,7 +21,7 @@ app.get("/", (req, res) => {
             </style>
         </head>
         <body>
-            <h1>My DevOps CI/CD Pipeline</h1>
+            <h1>DevOps CI/CD Pipeline</h1>
             <h2>Welcome to my Node.js Application</h2>
             <p>Developed by Bhanuprasad P</p>
             <p>Application Version: 2.0.0</p>
