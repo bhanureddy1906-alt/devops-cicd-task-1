@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: nodejs
-          image: bhanureddy1906/nodejs-demo-app:918cad1024c77b40733dfaf1069226efe9ba115d
+          image: bhanureddy1906/nodejs-demo-app:90b37e826f3368ada9637b88141978a0c8303566
           ports:
             - containerPort: 3000
 
